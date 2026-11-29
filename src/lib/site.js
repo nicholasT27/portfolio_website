@@ -5,7 +5,7 @@ export const whatsapp = '601165533097';
 export const whatsappUrl = (text = '') =>
 	`https://wa.me/${whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ''}`;
 
-// The résumé PDF lives in /static so replacing that file updates every link on the site.
-export const resumeUrl = '/Teoh_Kee_Siang_Resume.pdf';
+export const resumeUrl =
+	'https://drive.google.com/file/d/1eLlFJELCy2-5QhCFP3uvdQv0DY9UxJlE/view?usp=sharing';
 export const certificateUrl =
 	'https://drive.google.com/file/d/1TC5cQ-ors8yiV2AKKXMkgwWDJolJhBmW/view?usp=drive_link';

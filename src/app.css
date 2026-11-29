@@ -858,6 +858,9 @@ main.leaving .pg {
 	border-bottom: 1.5px solid var(--sage);
 	padding-bottom: 1px;
 }
+.flagship {
+	margin-bottom: 48px;
+}
 .card.wide {
 	display: grid;
 	grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);

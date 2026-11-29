@@ -17,7 +17,8 @@
 	style="--t:{project.tint}; --d:{(index % 3) * 0.1}s"
 >
 	<div class="img">
-		{#if project.category === 'client'}<span class="badge">Client project</span>{/if}
+		{#if project.category === 'client'}<span class="badge">Client project</span
+			>{:else if project.badge}<span class="badge">{project.badge}</span>{/if}
 		<img
 			src={project.image}
 			alt={`${project.title} project ${detailed ? 'preview' : 'interface'}`}
@@ -63,6 +64,9 @@
 					>{/if}
 				{#if project.source}<a href={project.source} target="_blank" rel="noreferrer"
 						>Source code ↗</a
+					>{/if}
+				{#if project.sourceExtra}<a href={project.sourceExtra.url} target="_blank" rel="noreferrer"
+						>{project.sourceExtra.label} ↗</a
 					>{/if}
 			</div>
 		{/if}

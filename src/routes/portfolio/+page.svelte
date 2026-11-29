@@ -1,5 +1,10 @@
 <script>
-	import { clientProjects, personalProjects, practiceProjects } from '$lib/projects';
+	import {
+		clientProjects,
+		flagshipProject,
+		personalProjects,
+		practiceProjects
+	} from '$lib/projects';
 	import ProjectCard from '$lib/ProjectCard.svelte';
 	import Testimonial from '$lib/Testimonial.svelte';
 
@@ -33,6 +38,19 @@
 	</section>
 
 	<Testimonial />
+
+	<!-- Final year project: the largest personal build, shown as a wide case study. -->
+	{#if flagshipProject}
+		<section class="sec wrap">
+			<div class="sh">
+				<div>
+					<p class="eyebrow rv">Final year project</p>
+					<h2 class="rv">A full system, from scanner to dashboard</h2>
+				</div>
+			</div>
+			<ProjectCard project={flagshipProject} index={0} detailed wide />
+		</section>
+	{/if}
 
 	<!-- Personal projects: maintained centrally in src/lib/projects.js. -->
 	<section class="sec wrap">

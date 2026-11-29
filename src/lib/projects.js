@@ -20,6 +20,29 @@ export const projects = [
 		tint: '#efe6e4'
 	},
 	{
+		title: 'Home Network Monitor',
+		category: 'personal',
+		flagship: true,
+		badge: 'Final year project',
+		description:
+			'A dashboard that finds every device on a home network, separates trusted devices from unknown ones, and emails an alert when a new or suspicious device joins.',
+		homeDescription:
+			'My final year project: a dashboard that spots unknown devices on a home network and emails an alert.',
+		brief:
+			'Most home networks are set up once and never checked, so the owner cannot tell when an unknown device joins.',
+		built:
+			'A dashboard that lists every device, lets you mark the ones you know as Trusted, and raises an alert and an email when a new one appears. A small PHP agent at home scans the network; a PHP and MySQL backend keeps each account’s data.',
+		image: '/home-network-monitor.png',
+		tags: ['React', 'Vite', 'PHP', 'MySQL'],
+		live: 'https://home-network-monitoring-frontend.pages.dev',
+		source: 'https://github.com/nicholasT27/home-network-monitoring-frontend',
+		sourceExtra: {
+			label: 'Backend & agent',
+			url: 'https://github.com/nicholasT27/home-network-monitoring-backend'
+		},
+		tint: '#e1e6ee'
+	},
+	{
 		title: 'Next Job',
 		category: 'personal',
 		description:
@@ -100,11 +123,13 @@ export const projects = [
 // sections. `practice: true` marks small exercises that are shown compactly.
 export const clientProjects = projects.filter((project) => project.category === 'client');
 export const personalProjects = projects.filter(
-	(project) => project.category === 'personal' && !project.practice
+	(project) => project.category === 'personal' && !project.practice && !project.flagship
 );
+// The final year project gets its own wide card above the personal projects.
+export const flagshipProject = projects.find((project) => project.flagship);
 export const practiceProjects = projects.filter((project) => project.practice);
 
 // The home page leads with the client case study, then a short set of personal projects.
 export const featuredPersonal = projects.filter(
-	(project) => project.featured && project.category === 'personal'
+	(project) => project.featured && project.category === 'personal' && !project.flagship
 );

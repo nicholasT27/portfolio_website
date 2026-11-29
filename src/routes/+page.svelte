@@ -1,5 +1,5 @@
 <script>
-	import { clientProjects, featuredPersonal } from '$lib/projects';
+	import { clientProjects, featuredPersonal, flagshipProject } from '$lib/projects';
 	import { whatsappUrl, resumeUrl } from '$lib/site';
 	import BuildScene from '$lib/BuildScene.svelte';
 	import ProjectCard from '$lib/ProjectCard.svelte';
@@ -196,6 +196,11 @@
 				<h2 class="rv">Full-stack builds I made to sharpen my skills</h2>
 			</div>
 		</div>
+		{#if flagshipProject}
+			<div class="flagship">
+				<ProjectCard project={flagshipProject} index={0} wide />
+			</div>
+		{/if}
 		<div class="cards">
 			{#each featuredPersonal as project, index}
 				<ProjectCard {project} {index} />

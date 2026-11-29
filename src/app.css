@@ -850,11 +850,13 @@ main.leaving .pg {
 }
 .card .links {
 	display: flex;
-	gap: 18px;
+	flex-wrap: wrap;
+	gap: 8px 18px;
 	margin-top: 12px;
 	font-size: 14px;
 }
 .card .links a {
+	white-space: nowrap;
 	border-bottom: 1.5px solid var(--sage);
 	padding-bottom: 1px;
 }

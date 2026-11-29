@@ -63,7 +63,7 @@
 				{#if project.live}<a href={project.live} target="_blank" rel="noreferrer">Live site ↗</a
 					>{/if}
 				{#if project.source}<a href={project.source} target="_blank" rel="noreferrer"
-						>Source code ↗</a
+						>{project.sourceLabel ?? 'Source code'} ↗</a
 					>{/if}
 				{#if project.sourceExtra}<a href={project.sourceExtra.url} target="_blank" rel="noreferrer"
 						>{project.sourceExtra.label} ↗</a

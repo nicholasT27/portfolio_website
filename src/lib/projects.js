@@ -36,8 +36,9 @@ export const projects = [
 		tags: ['React', 'Vite', 'PHP', 'MySQL'],
 		live: 'https://home-network-monitoring-frontend.pages.dev',
 		source: 'https://github.com/nicholasT27/home-network-monitoring-frontend',
+		sourceLabel: 'Frontend dashboard source code',
 		sourceExtra: {
-			label: 'Backend & agent',
+			label: 'Backend & agent source code',
 			url: 'https://github.com/nicholasT27/home-network-monitoring-backend'
 		},
 		tint: '#e1e6ee'
